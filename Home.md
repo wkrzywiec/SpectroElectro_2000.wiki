@@ -10,6 +10,7 @@ Apart from data visualization this program can determine values of ionization po
 electron affinity (EA), which could be, with a certain degree of approximation, termed HOMO and LUMO, respectively (from cyclic voltammograms). Furthermore it helps to calibrate cyclic voltammograms by using IP from ferrocen measurement. Finally it determine the optical band gap from absorption spectra
 
 ## Screenshots
+![](https://github.com/wkrzywiec/SpectroElectro_2000/blob/master/spectroelectro1.PNG) ![](https://github.com/wkrzywiec/SpectroElectro_2000/blob/master/spectroelectro2.PNG) ![](https://github.com/wkrzywiec/SpectroElectro_2000/blob/master/spectroelectro3.PNG)
 
 ## Further to do
 
